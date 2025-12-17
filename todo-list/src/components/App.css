@@ -1,0 +1,86 @@
+.container {
+  display: flex;
+  align-items: center;
+  padding-top: 3rem;
+  flex-direction: column;
+}
+
+h1 {
+  color: #fff;
+  font-size: 2.8rem;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 3rem;
+  border-radius: 1rem;
+  background-color: #2e2d4e;
+  max-width: 50%;
+  width: 40rem;
+  margin-bottom: 2rem;
+
+  & button {
+    border-radius: 3rem;
+    background-color: #8b8ae1;
+    height: 4rem;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    font-size: 1.4rem;
+  }
+
+  & button:hover {
+    opacity: 0.8;
+  }
+
+  & input {
+    border: 0.1rem solid #48456c;
+    border-radius: 3rem;
+    height: 4rem;
+    background-color: #363653;
+    color: #fff;
+    font-size: 1.6rem;
+    padding-left: 1rem;
+    outline: none;
+  }
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  background-color: #2e2d4e;
+  margin: 1rem;
+  padding: 1rem;
+  width: 40rem;
+  border-radius: 1rem;
+
+  & p {
+    color: #fff;
+    font-weight: bold;
+
+    & span {
+      font-weight: normal;
+    }
+  }
+
+  & button {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.4rem;
+  }
+
+  .button-group {
+    display: flex; /* Ativa o modo flexbox */
+    gap: 12px; /* Define o espaço exato entre os botões (ajuste como preferir) */
+    align-items: center; /* Alinha os ícones verticalmente ao centro */
+  }
+
+  & button:hover {
+    transform: scale(1.1);
+  }
+}
