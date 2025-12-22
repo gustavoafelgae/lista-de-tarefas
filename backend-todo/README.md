@@ -96,3 +96,18 @@ Nest is an MIT-licensed open source project. It can grow thanks to the sponsors 
 ## License
 
 Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
+
+Clonar o repositório
+git clone https://github.com/gustavoafelgae/lista-de-tarefas
+cd lista-de-tarefas
+
+Configurar o Backend
+cd backend-todo
+npm install
+npx prisma migrate dev --name init
+npm run start:dev
+
+Configurar o Frontend
+cd todo-list
+npm install
+npm run dev
