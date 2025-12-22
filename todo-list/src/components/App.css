@@ -58,6 +58,12 @@ form {
   width: 40rem;
   border-radius: 1rem;
 
+  .completed-text span {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.6;
+  }
+
   & p {
     color: #fff;
     font-weight: bold;
@@ -75,12 +81,18 @@ form {
   }
 
   .button-group {
-    display: flex; /* Ativa o modo flexbox */
-    gap: 12px; /* Define o espaço exato entre os botões (ajuste como preferir) */
-    align-items: center; /* Alinha os ícones verticalmente ao centro */
+    display: flex;
+    gap: 12px;
+    align-items: center;
   }
 
   & button:hover {
     transform: scale(1.1);
   }
+}
+
+.completed-text span {
+  text-decoration: line-through;
+  color: #888;
+  opacity: 0.6;
 }
